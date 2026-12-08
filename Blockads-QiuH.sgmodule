@@ -65,12 +65,6 @@ DOMAIN,zlink.ugsdk.cn,REJECT,pre-matching,extended-matching
 DOMAIN,lf-normal-gr-sourcecdn.bytegecko.com,REJECT,pre-matching,extended-matching
 DOMAIN,lf-webcast-gr-sourcecdn.bytegecko.com,REJECT,pre-matching,extended-matching
 DOMAIN,p3-developer.bytemaimg.com,REJECT,pre-matching,extended-matching
-DOMAIN,effect.snssdk.com,REJECT,pre-matching,extended-matching
-DOMAIN,i.snssdk.com,REJECT,pre-matching,extended-matching
-DOMAIN,is-lq.snssdk.com,REJECT,pre-matching,extended-matching
-DOMAIN,is.snssdk.com,REJECT,pre-matching,extended-matching
-DOMAIN,security.snssdk.com,REJECT,pre-matching,extended-matching
-DOMAIN,vas.snssdk.com,REJECT,pre-matching,extended-matching
 DOMAIN,abtest3-misc.zijieapi.com,REJECT,pre-matching,extended-matching
 DOMAIN,ads3-normal.zijieapi.com,REJECT,pre-matching,extended-matching
 DOMAIN,ads5-normal.zijieapi.com,REJECT,pre-matching,extended-matching
